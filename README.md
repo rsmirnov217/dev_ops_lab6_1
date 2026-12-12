@@ -31,5 +31,5 @@ sites:
 ![alt text](/img/Screenshot_6.png)
 7. Скрипт который запускает плейбук с ролью.
 ![alt text](/img/Screenshot_7.png)
-8. Проверка резкльтата 
+8. Проверка результата 
 ![alt text](/img/Screenshot_8.png)
